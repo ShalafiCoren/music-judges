@@ -1,0 +1,7 @@
+# Needed by every judge and by the tests. ffmpeg and ffprobe must also be on the PATH.
+numpy
+# Optional, depending on the judge (see the README):
+#   audio-separator and torch     voz.py, cola.py --separa-validacion
+#   beat-this and torch           pulso.py
+#   torch and transformers        mide.py --real, tanda.py --letra (CUDA GPU)
+#   faster-whisper                oido_cpu.py, tanda.py --letra-cpu

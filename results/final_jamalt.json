@@ -1,0 +1,511 @@
+{
+ "filas": [
+  {
+   "cancion": "10._Disparan_-_criatura.mp3",
+   "segundos": 160.0,
+   "entera": {
+    "final_db": -3.2,
+    "cola_muda_s": 1.35,
+    "caida_db": 3.4,
+    "apaga_s": 0.3
+   },
+   "cortada_35": {
+    "final_db": 0.6,
+    "cola_muda_s": 0.0,
+    "caida_db": 0.1,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 0.3,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.2,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Baila_-_Alfonso_Lugo.mp3",
+   "segundos": 210.5,
+   "entera": {
+    "final_db": -34.2,
+    "cola_muda_s": 0.83,
+    "caida_db": 34.7,
+    "apaga_s": 2.05
+   },
+   "cortada_35": {
+    "final_db": 2.2,
+    "cola_muda_s": 0.0,
+    "caida_db": -1.7,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -0.2,
+    "cola_muda_s": 0.0,
+    "caida_db": 0.7,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Besando_Sapos_-_Dream_Tabu.mp3",
+   "segundos": 250.5,
+   "entera": {
+    "final_db": -30.5,
+    "cola_muda_s": 5.98,
+    "caida_db": 25.1,
+    "apaga_s": 3.1
+   },
+   "cortada_35": {
+    "final_db": 3.6,
+    "cola_muda_s": 0.0,
+    "caida_db": -0.7,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -4.4,
+    "cola_muda_s": 0.0,
+    "caida_db": 5.2,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.mp3",
+   "segundos": 219.0,
+   "entera": {
+    "final_db": -28.7,
+    "cola_muda_s": 2.22,
+    "caida_db": 30.5,
+    "apaga_s": 1.3
+   },
+   "cortada_35": {
+    "final_db": 0.0,
+    "cola_muda_s": 0.0,
+    "caida_db": 0.0,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -0.7,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.5,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Caralibro_-_Vagos_Permanentes.mp3",
+   "segundos": 278.6,
+   "entera": {
+    "final_db": -30.8,
+    "cola_muda_s": 3.31,
+    "caida_db": 30.6,
+    "apaga_s": 2.05
+   },
+   "cortada_35": {
+    "final_db": -0.3,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.0,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -3.2,
+    "cola_muda_s": 0.0,
+    "caida_db": 4.6,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Diosa_de_la_noche_-_Brunela_Crochenci.mp3",
+   "segundos": 230.1,
+   "entera": {
+    "final_db": -38.7,
+    "cola_muda_s": 2.46,
+    "caida_db": 20.4,
+    "apaga_s": 6.8
+   },
+   "cortada_35": {
+    "final_db": 1.1,
+    "cola_muda_s": 0.0,
+    "caida_db": 0.6,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -0.7,
+    "cola_muda_s": 0.0,
+    "caida_db": -1.9,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Esencia_-_NandoMalo_.mp3",
+   "segundos": 261.6,
+   "entera": {
+    "final_db": -28.2,
+    "cola_muda_s": 1.15,
+    "caida_db": 26.6,
+    "apaga_s": 1.0
+   },
+   "cortada_35": {
+    "final_db": -0.8,
+    "cola_muda_s": 0.0,
+    "caida_db": -0.1,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 3.0,
+    "cola_muda_s": 0.0,
+    "caida_db": -1.5,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Fantasma_-_Los_Rombos.mp3",
+   "segundos": 166.0,
+   "entera": {
+    "final_db": -41.3,
+    "cola_muda_s": 3.01,
+    "caida_db": 26.4,
+    "apaga_s": 4.3
+   },
+   "cortada_35": {
+    "final_db": 0.8,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.3,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 2.4,
+    "cola_muda_s": 0.0,
+    "caida_db": -5.1,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Guayeteo_-_JhoyKing.mp3",
+   "segundos": 157.7,
+   "entera": {
+    "final_db": -37.4,
+    "cola_muda_s": 2.61,
+    "caida_db": 31.0,
+    "apaga_s": 3.25
+   },
+   "cortada_35": {
+    "final_db": 0.6,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.8,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 0.8,
+    "cola_muda_s": 0.0,
+    "caida_db": -0.4,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.mp3",
+   "segundos": 213.5,
+   "entera": {
+    "final_db": 1.8,
+    "cola_muda_s": 0.96,
+    "caida_db": 0.6,
+    "apaga_s": 0.2
+   },
+   "cortada_35": {
+    "final_db": 2.9,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.6,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 3.6,
+    "cola_muda_s": 0.0,
+    "caida_db": -2.0,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Intentando_Destacar_-_Sundayers_.mp3",
+   "segundos": 220.0,
+   "entera": {
+    "final_db": -2.0,
+    "cola_muda_s": 4.72,
+    "caida_db": 2.0,
+    "apaga_s": 0.4
+   },
+   "cortada_35": {
+    "final_db": 0.9,
+    "cola_muda_s": 0.01,
+    "caida_db": -0.2,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -2.7,
+    "cola_muda_s": 0.0,
+    "caida_db": 0.8,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "La_rumba_del_coronavirus_-_Rich_Don_Jeri.mp3",
+   "segundos": 187.2,
+   "entera": {
+    "final_db": -18.0,
+    "cola_muda_s": 4.7,
+    "caida_db": 19.4,
+    "apaga_s": 0.9
+   },
+   "cortada_35": {
+    "final_db": 1.4,
+    "cola_muda_s": 0.02,
+    "caida_db": -1.7,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -4.3,
+    "cola_muda_s": 0.0,
+    "caida_db": 4.2,
+    "apaga_s": 0.05
+   }
+  },
+  {
+   "cancion": "Palabras_-_Javier_Gomez_Bello.mp3",
+   "segundos": 216.2,
+   "entera": {
+    "final_db": -23.5,
+    "cola_muda_s": 1.87,
+    "caida_db": 22.5,
+    "apaga_s": 1.8
+   },
+   "cortada_35": {
+    "final_db": 1.0,
+    "cola_muda_s": 0.0,
+    "caida_db": -0.4,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 0.7,
+    "cola_muda_s": 0.0,
+    "caida_db": -0.9,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Quiero_y_Puedo_-_Nacidos_de_la_Tierra.mp3",
+   "segundos": 236.2,
+   "entera": {
+    "final_db": -20.1,
+    "cola_muda_s": 0.61,
+    "caida_db": 19.5,
+    "apaga_s": 0.85
+   },
+   "cortada_35": {
+    "final_db": -0.2,
+    "cola_muda_s": 0.01,
+    "caida_db": 0.2,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -0.1,
+    "cola_muda_s": 0.0,
+    "caida_db": -0.8,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Sin_miedo_-_Living_Camboya.mp3",
+   "segundos": 222.9,
+   "entera": {
+    "final_db": -34.5,
+    "cola_muda_s": 2.54,
+    "caida_db": 31.7,
+    "apaga_s": 2.95
+   },
+   "cortada_35": {
+    "final_db": -0.8,
+    "cola_muda_s": 0.01,
+    "caida_db": 1.3,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -3.9,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.4,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Te_Recuerdo_-_Wilson_Way.mp3",
+   "segundos": 193.7,
+   "entera": {
+    "final_db": -22.3,
+    "cola_muda_s": 2.78,
+    "caida_db": 3.2,
+    "apaga_s": 1.2
+   },
+   "cortada_35": {
+    "final_db": 0.2,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.1,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 0.2,
+    "cola_muda_s": 0.0,
+    "caida_db": 3.2,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Vente_-_Fafarulo_Calabaza.mp3",
+   "segundos": 336.0,
+   "entera": {
+    "final_db": -42.7,
+    "cola_muda_s": 4.6,
+    "caida_db": 21.3,
+    "apaga_s": 7.2
+   },
+   "cortada_35": {
+    "final_db": -0.7,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.0,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -0.7,
+    "cola_muda_s": 0.0,
+    "caida_db": 1.4,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "Yuanan_-_Miedo_-_Yuanan.mp3",
+   "segundos": 169.2,
+   "entera": {
+    "final_db": -30.7,
+    "cola_muda_s": 1.62,
+    "caida_db": 31.8,
+    "apaga_s": 1.3
+   },
+   "cortada_35": {
+    "final_db": -1.1,
+    "cola_muda_s": 0.0,
+    "caida_db": -2.7,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -1.8,
+    "cola_muda_s": 0.0,
+    "caida_db": -3.3,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "te_amo_-_fabios_la_nueva_expresion_de_la_cancion.mp3",
+   "segundos": 194.8,
+   "entera": {
+    "final_db": -19.0,
+    "cola_muda_s": 0.02,
+    "caida_db": 20.9,
+    "apaga_s": 0.95
+   },
+   "cortada_35": {
+    "final_db": 0.2,
+    "cola_muda_s": 0.02,
+    "caida_db": 0.4,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": 0.2,
+    "cola_muda_s": 0.0,
+    "caida_db": 0.5,
+    "apaga_s": 0.0
+   }
+  },
+  {
+   "cancion": "¡Óyeme_tiburón!_-_Corrientes.mp3",
+   "segundos": 180.1,
+   "entera": {
+    "final_db": -23.5,
+    "cola_muda_s": 2.83,
+    "caida_db": 24.8,
+    "apaga_s": 1.2
+   },
+   "cortada_35": {
+    "final_db": 2.3,
+    "cola_muda_s": 0.0,
+    "caida_db": -1.1,
+    "apaga_s": 0.0
+   },
+   "cortada_65": {
+    "final_db": -0.1,
+    "cola_muda_s": 0.0,
+    "caida_db": -1.8,
+    "apaga_s": 0.0
+   }
+  }
+ ],
+ "enteras": [
+  -42.7,
+  -41.3,
+  -38.7,
+  -37.4,
+  -34.5,
+  -34.2,
+  -30.8,
+  -30.7,
+  -30.5,
+  -28.7,
+  -28.2,
+  -23.5,
+  -23.5,
+  -22.3,
+  -20.1,
+  -19.0,
+  -18.0,
+  -3.2,
+  -2.0,
+  1.8
+ ],
+ "cortadas": [
+  -4.4,
+  -4.3,
+  -3.9,
+  -3.2,
+  -2.7,
+  -1.8,
+  -1.1,
+  -0.8,
+  -0.8,
+  -0.7,
+  -0.7,
+  -0.7,
+  -0.7,
+  -0.3,
+  -0.2,
+  -0.2,
+  -0.1,
+  -0.1,
+  0.0,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.3,
+  0.6,
+  0.6,
+  0.7,
+  0.8,
+  0.8,
+  0.9,
+  1.0,
+  1.1,
+  1.4,
+  2.2,
+  2.3,
+  2.4,
+  2.9,
+  3.0,
+  3.6,
+  3.6
+ ],
+ "corte_db": -11.2,
+ "fallos_enteras": 0,
+ "fallos_cortadas": 0
+}

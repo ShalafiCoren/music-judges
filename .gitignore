@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# los conjuntos de datos, lo que escriben las validaciones y los modelos que se bajan solos
+data/
+results/*
+!results/cola_jamalt.json
+!results/final_jamalt.json
+!results/jam_alt_es.json
+!results/tempo_guitarset.json
+!results/tempo_guitarset_beatthis.json
+!results/voz_musdb.json
+models/

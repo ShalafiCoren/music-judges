@@ -1,0 +1,713 @@
+{
+ "Baila_-_Alfonso_Lugo": {
+  "lengua": "es",
+  "genero": "Pop",
+  "dura": 210.48,
+  "muda": 0.95,
+  "ultima_voz": 185.54,
+  "cola": 23.99,
+  "oido_s": 65.1
+ },
+ "Besando_Sapos_-_Dream_Tabu": {
+  "lengua": "es",
+  "genero": "Indie",
+  "dura": 250.53,
+  "muda": 6.09,
+  "ultima_voz": 238.78,
+  "cola": 5.66,
+  "oido_s": 71.8
+ },
+ "Caralibro_-_Vagos_Permanentes": {
+  "lengua": "es",
+  "genero": "Reggae",
+  "dura": 278.61,
+  "muda": 3.38,
+  "ultima_voz": 224.06,
+  "cola": 51.17,
+  "oido_s": 58.9
+ },
+ "CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO": {
+  "lengua": "es",
+  "genero": "Electronic",
+  "dura": 218.97,
+  "muda": 2.35,
+  "ultima_voz": 215.33,
+  "cola": 1.3,
+  "oido_s": 63.9
+ },
+ "Diosa_de_la_noche_-_Brunela_Crochenci": {
+  "lengua": "es",
+  "genero": "Indie",
+  "dura": 230.06,
+  "muda": 3.64,
+  "ultima_voz": 202.63,
+  "cola": 23.79,
+  "oido_s": 71.9
+ },
+ "10._Disparan_-_criatura": {
+  "lengua": "es",
+  "genero": "Rock",
+  "dura": 160.0,
+  "muda": 1.41,
+  "ultima_voz": 158.24,
+  "cola": 0.35,
+  "oido_s": 56.8
+ },
+ "Esencia_-_NandoMalo_": {
+  "lengua": "es",
+  "genero": "Folk",
+  "dura": 261.6,
+  "muda": 1.27,
+  "ultima_voz": 250.23,
+  "cola": 10.1,
+  "oido_s": 66.2
+ },
+ "Fantasma_-_Los_Rombos": {
+  "lengua": "es",
+  "genero": "Folk",
+  "dura": 166.01,
+  "muda": 3.05,
+  "ultima_voz": 154.83,
+  "cola": 8.14,
+  "oido_s": 72.6
+ },
+ "Guayeteo_-_JhoyKing": {
+  "lengua": "es",
+  "genero": "Pop",
+  "dura": 157.71,
+  "muda": 2.06,
+  "ultima_voz": 151.89,
+  "cola": 3.76,
+  "oido_s": 66.7
+ },
+ "Háblame_-_(Talk_to_me)_-_Brunela_Crochenci": {
+  "lengua": "es",
+  "genero": "Jazz",
+  "dura": 213.51,
+  "muda": 1.09,
+  "ultima_voz": 211.42,
+  "cola": 1.0,
+  "oido_s": 66.7
+ },
+ "Intentando_Destacar_-_Sundayers_": {
+  "lengua": "es",
+  "genero": "Reggae",
+  "dura": 220.02,
+  "muda": 4.79,
+  "ultima_voz": 192.63,
+  "cola": 22.61,
+  "oido_s": 59.6
+ },
+ "La_rumba_del_coronavirus_-_Rich_Don_Jeri": {
+  "lengua": "es",
+  "genero": "Folk",
+  "dura": 187.2,
+  "muda": 4.72,
+  "ultima_voz": 179.07,
+  "cola": 3.41,
+  "oido_s": 64.4
+ },
+ "¡Óyeme_tiburón!_-_Corrientes": {
+  "lengua": "es",
+  "genero": "Rock",
+  "dura": 180.13,
+  "muda": 2.93,
+  "ultima_voz": 175.01,
+  "cola": 2.2,
+  "oido_s": 63.4
+ },
+ "Yuanan_-_Miedo_-_Yuanan": {
+  "lengua": "es",
+  "genero": "Reggae",
+  "dura": 169.22,
+  "muda": 1.7,
+  "ultima_voz": 165.84,
+  "cola": 1.68,
+  "oido_s": 66.8
+ },
+ "Palabras_-_Javier_Gomez_Bello": {
+  "lengua": "es",
+  "genero": "Pop",
+  "dura": 216.22,
+  "muda": 1.94,
+  "ultima_voz": 209.29,
+  "cola": 5.0,
+  "oido_s": 61.9
+ },
+ "Quiero_y_Puedo_-_Nacidos_de_la_Tierra": {
+  "lengua": "es",
+  "genero": "Hip-Hop",
+  "dura": 236.16,
+  "muda": 0.67,
+  "ultima_voz": 234.36,
+  "cola": 1.13,
+  "oido_s": 59.2
+ },
+ "Sin_miedo_-_Living_Camboya": {
+  "lengua": "es",
+  "genero": "Indie",
+  "dura": 222.89,
+  "muda": 2.65,
+  "ultima_voz": 209.99,
+  "cola": 10.25,
+  "oido_s": 65.6
+ },
+ "te_amo_-_fabios_la_nueva_expresion_de_la_cancion": {
+  "lengua": "es",
+  "genero": "Folk",
+  "dura": 194.77,
+  "muda": 0.09,
+  "ultima_voz": 190.84,
+  "cola": 3.83,
+  "oido_s": 80.7
+ },
+ "Te_Recuerdo_-_Wilson_Way": {
+  "lengua": "es",
+  "genero": "Hip-Hop",
+  "dura": 193.68,
+  "muda": 2.86,
+  "ultima_voz": 178.48,
+  "cola": 12.34,
+  "oido_s": 75.3
+ },
+ "Vente_-_Fafarulo_Calabaza": {
+  "lengua": "es",
+  "genero": "Electronic",
+  "dura": 336.0,
+  "muda": 4.75,
+  "ultima_voz": 330.91,
+  "cola": 0.34,
+  "oido_s": 74.0
+ },
+ "HILA_-_Give_Me_the_Same": {
+  "lengua": "en",
+  "genero": "Pop",
+  "dura": 233.62,
+  "muda": 1.47,
+  "ultima_voz": 230.55,
+  "cola": 1.61,
+  "oido_s": 69.0
+ },
+ "Quentin_Hannappe_-_Keep_On": {
+  "lengua": "en",
+  "genero": "Pop",
+  "dura": 189.84,
+  "muda": 5.65,
+  "ultima_voz": 164.73,
+  "cola": 19.46,
+  "oido_s": 70.9
+ },
+ "Songwriterz_-_Back_In_Time": {
+  "lengua": "en",
+  "genero": "Pop",
+  "dura": 209.03,
+  "muda": 1.1,
+  "ultima_voz": 203.92,
+  "cola": 4.01,
+  "oido_s": 70.4
+ },
+ "Kinematic_-_Peyote": {
+  "lengua": "en",
+  "genero": "Rock",
+  "dura": 183.37,
+  "muda": 0.11,
+  "ultima_voz": 130.98,
+  "cola": 52.29,
+  "oido_s": 64.8
+ },
+ "Avercage_-_Embers": {
+  "lengua": "en",
+  "genero": "Rock",
+  "dura": 242.56,
+  "muda": 2.27,
+  "ultima_voz": 230.58,
+  "cola": 9.71,
+  "oido_s": 71.9
+ },
+ "Color_Out_-_Falling_Star": {
+  "lengua": "en",
+  "genero": "Rock",
+  "dura": 221.98,
+  "muda": 0.93,
+  "ultima_voz": 194.92,
+  "cola": 26.13,
+  "oido_s": 55.9
+ },
+ "The.madpix.project_-_One_Way_Street": {
+  "lengua": "en",
+  "genero": "Electronic",
+  "dura": 171.0,
+  "muda": 1.44,
+  "ultima_voz": 169.61,
+  "cola": -0.05,
+  "oido_s": 63.8
+ },
+ "Wordsmith_-_The_Statement": {
+  "lengua": "en",
+  "genero": "Hip-Hop",
+  "dura": 171.2,
+  "muda": 1.63,
+  "ultima_voz": 166.7,
+  "cola": 2.87,
+  "oido_s": 60.6
+ },
+ "JASON_MILLER_-_CROWD_PLEASER": {
+  "lengua": "en",
+  "genero": "Hip-Hop",
+  "dura": 192.8,
+  "muda": 1.0,
+  "ultima_voz": 173.41,
+  "cola": 18.39,
+  "oido_s": 73.4
+ },
+ "Lower_Loveday_-_Is_It_Right_": {
+  "lengua": "en",
+  "genero": "Indie",
+  "dura": 180.06,
+  "muda": 5.94,
+  "ultima_voz": 170.4,
+  "cola": 3.73,
+  "oido_s": 64.8
+ },
+ "Pure_Mids_-_The_Leader": {
+  "lengua": "en",
+  "genero": "Indie",
+  "dura": 262.4,
+  "muda": 3.02,
+  "ultima_voz": 216.84,
+  "cola": 42.54,
+  "oido_s": 72.0
+ },
+ "Ridgway_-_Fire_Inside": {
+  "lengua": "en",
+  "genero": "Reggae",
+  "dura": 283.93,
+  "muda": 1.84,
+  "ultima_voz": 274.28,
+  "cola": 7.81,
+  "oido_s": 63.2
+ },
+ "Moon_I_Mean_-_Wrong_Concept": {
+  "lengua": "en",
+  "genero": "Reggae",
+  "dura": 220.0,
+  "muda": 3.57,
+  "ultima_voz": 200.02,
+  "cola": 16.41,
+  "oido_s": 67.4
+ },
+ "Slingshot_Miracle_-_Whistler": {
+  "lengua": "en",
+  "genero": "Blues",
+  "dura": 229.22,
+  "muda": 0.69,
+  "ultima_voz": 224.76,
+  "cola": 3.77,
+  "oido_s": 65.0
+ },
+ "The_Rinn_-_Voices__2017_Version_": {
+  "lengua": "en",
+  "genero": "Metal",
+  "dura": 231.22,
+  "muda": 3.23,
+  "ultima_voz": 226.51,
+  "cola": 1.48,
+  "oido_s": 63.6
+ },
+ "Rxbyn_-_Bad_Side": {
+  "lengua": "en",
+  "genero": "RNB",
+  "dura": 216.56,
+  "muda": 4.37,
+  "ultima_voz": 205.06,
+  "cola": 7.13,
+  "oido_s": 61.5
+ },
+ "Tom_Orlando_-_The_One__feat._Tina_G_": {
+  "lengua": "en",
+  "genero": "RNB",
+  "dura": 240.05,
+  "muda": 0.43,
+  "ultima_voz": 239.56,
+  "cola": 0.06,
+  "oido_s": 67.0
+ },
+ "LUNABLIND_-_Vision__Radio_Edit_": {
+  "lengua": "en",
+  "genero": "Pop",
+  "dura": 220.71,
+  "muda": 5.04,
+  "ultima_voz": 213.73,
+  "cola": 1.95,
+  "oido_s": 70.6
+ },
+ "Explosive_Ear_Candy_-_Like_The_Sun": {
+  "lengua": "en",
+  "genero": "Pop",
+  "dura": 192.92,
+  "muda": 2.89,
+  "ultima_voz": 184.05,
+  "cola": 5.98,
+  "oido_s": 67.8
+ },
+ "Cortez_-_Feel__Stripped_": {
+  "lengua": "en",
+  "genero": "Pop",
+  "dura": 240.56,
+  "muda": 5.49,
+  "ultima_voz": 231.48,
+  "cola": 3.59,
+  "oido_s": 63.2
+ },
+ "1_Freak_-_Automatisch_Gekommen": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 188.4,
+  "muda": 3.0,
+  "ultima_voz": 185.37,
+  "cola": 0.03,
+  "oido_s": 70.9
+ },
+ "Bitte_beweg_dich_nicht_-_Bukto": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 273.36,
+  "muda": 1.12,
+  "ultima_voz": 259.5,
+  "cola": 12.74,
+  "oido_s": 67.3
+ },
+ "Burn_Out_Man_-_Abendblau": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 259.86,
+  "muda": 2.36,
+  "ultima_voz": 251.81,
+  "cola": 5.69,
+  "oido_s": 74.2
+ },
+ "Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique": {
+  "lengua": "de",
+  "genero": "Electronic",
+  "dura": 247.84,
+  "muda": 1.18,
+  "ultima_voz": 143.97,
+  "cola": 102.69,
+  "oido_s": 64.0
+ },
+ "Da_wurdest_du_geboren_-_Alice_Tlustos_": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 207.36,
+  "muda": 4.52,
+  "ultima_voz": 200.76,
+  "cola": 2.08,
+  "oido_s": 65.7
+ },
+ "Der_Baum_-_Dienstag_is_Damensauna_(2)": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 209.25,
+  "muda": 1.49,
+  "ultima_voz": 176.87,
+  "cola": 30.88,
+  "oido_s": 78.9
+ },
+ "Der_Musiker_-_d-music": {
+  "lengua": "de",
+  "genero": "Hip-Hop",
+  "dura": 270.83,
+  "muda": 2.21,
+  "ultima_voz": 242.19,
+  "cola": 26.43,
+  "oido_s": 64.8
+ },
+ "dich_gehen_zu_sehn._-_Wingenbach_Frank": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 192.87,
+  "muda": 0.85,
+  "ultima_voz": 189.22,
+  "cola": 2.81,
+  "oido_s": 67.4
+ },
+ "Die_Revolution_gehört_Dir!_-_partysahnen": {
+  "lengua": "de",
+  "genero": "Indie",
+  "dura": 167.48,
+  "muda": 4.41,
+  "ultima_voz": 160.5,
+  "cola": 2.57,
+  "oido_s": 63.7
+ },
+ "Drei_Nüsse_-_patrouille": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 259.13,
+  "muda": 0.63,
+  "ultima_voz": 222.73,
+  "cola": 35.77,
+  "oido_s": 64.7
+ },
+ "Freifliegen_-_durch.dick.und.duenn": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 250.26,
+  "muda": 5.75,
+  "ultima_voz": 189.95,
+  "cola": 54.56,
+  "oido_s": 67.4
+ },
+ "Fußabdrücke_-_Andreas_Jachmann": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 241.49,
+  "muda": 1.57,
+  "ultima_voz": 232.68,
+  "cola": 7.24,
+  "oido_s": 67.3
+ },
+ "Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 258.0,
+  "muda": 0.07,
+  "ultima_voz": 255.06,
+  "cola": 2.87,
+  "oido_s": 65.0
+ },
+ "Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2)": {
+  "lengua": "de",
+  "genero": "Rock",
+  "dura": 157.37,
+  "muda": 3.02,
+  "ultima_voz": 120.59,
+  "cola": 33.77,
+  "oido_s": 59.7
+ },
+ "Keine_Lust_-_Jonny_M": {
+  "lengua": "de",
+  "genero": "Reggae",
+  "dura": 228.55,
+  "muda": 1.8,
+  "ultima_voz": 226.06,
+  "cola": 0.69,
+  "oido_s": 65.3
+ },
+ "Musik_-_Heiko": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 295.13,
+  "muda": 0.48,
+  "ultima_voz": 264.56,
+  "cola": 30.09,
+  "oido_s": 81.0
+ },
+ "Schnodderdodder_-_Abendblau": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 196.96,
+  "muda": 2.19,
+  "ultima_voz": 188.71,
+  "cola": 6.06,
+  "oido_s": 68.4
+ },
+ "Sehnsucht-Unplugged_-_REH-TORTE": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 233.44,
+  "muda": 0.61,
+  "ultima_voz": 230.47,
+  "cola": 2.36,
+  "oido_s": 58.9
+ },
+ "SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23": {
+  "lengua": "de",
+  "genero": "Hip-Hop",
+  "dura": 211.33,
+  "muda": 7.03,
+  "ultima_voz": 203.48,
+  "cola": 0.82,
+  "oido_s": 72.8
+ },
+ "Veränderung_-_doromusis": {
+  "lengua": "de",
+  "genero": "Pop",
+  "dura": 193.8,
+  "muda": 0.11,
+  "ultima_voz": 191.35,
+  "cola": 2.33,
+  "oido_s": 82.3
+ },
+ "Capotes_à_un_Franc_-_elmanu": {
+  "lengua": "fr",
+  "genero": "Country",
+  "dura": 187.96,
+  "muda": 2.43,
+  "ultima_voz": 183.35,
+  "cola": 2.19,
+  "oido_s": 72.2
+ },
+ "CHRISTMAS_AVEC_TOI_-_imfreshyourepretty": {
+  "lengua": "fr",
+  "genero": "Pop",
+  "dura": 233.63,
+  "muda": 1.99,
+  "ultima_voz": 229.62,
+  "cola": 2.03,
+  "oido_s": 59.6
+ },
+ "Confession_-_Quesabe": {
+  "lengua": "fr",
+  "genero": "Hip-Hop",
+  "dura": 147.8,
+  "muda": 0.13,
+  "ultima_voz": 136.99,
+  "cola": 10.68,
+  "oido_s": 64.6
+ },
+ "Culture_&_Co._-_cool.cavemen": {
+  "lengua": "fr",
+  "genero": "Rock",
+  "dura": 212.04,
+  "muda": 1.44,
+  "ultima_voz": 190.62,
+  "cola": 19.97,
+  "oido_s": 58.6
+ },
+ "de_bonne_humeur_-_Le_Nez_Tordu": {
+  "lengua": "fr",
+  "genero": "Pop",
+  "dura": 161.15,
+  "muda": 2.8,
+  "ultima_voz": 139.75,
+  "cola": 18.61,
+  "oido_s": 64.5
+ },
+ "l'abandon_-_flo": {
+  "lengua": "fr",
+  "genero": "Country",
+  "dura": 209.7,
+  "muda": 0.28,
+  "ultima_voz": 190.94,
+  "cola": 18.48,
+  "oido_s": 67.1
+ },
+ "Le_musée_d'air_contemporain_-_KPTN": {
+  "lengua": "fr",
+  "genero": "Jazz",
+  "dura": 184.2,
+  "muda": 0.42,
+  "ultima_voz": 178.02,
+  "cola": 5.77,
+  "oido_s": 66.1
+ },
+ "Les_files_d'attente_-_Law'": {
+  "lengua": "fr",
+  "genero": "Pop",
+  "dura": 195.6,
+  "muda": 1.9,
+  "ultima_voz": 189.77,
+  "cola": 3.93,
+  "oido_s": 64.0
+ },
+ "Libre_by_CybeR_AttaCK_-_CyberAttacK": {
+  "lengua": "fr",
+  "genero": "Rock",
+  "dura": 216.93,
+  "muda": 1.38,
+  "ultima_voz": 156.26,
+  "cola": 59.3,
+  "oido_s": 66.9
+ },
+ "Mère_nature_-_Law'": {
+  "lengua": "fr",
+  "genero": "Rock",
+  "dura": 225.27,
+  "muda": 2.28,
+  "ultima_voz": 222.68,
+  "cola": 0.32,
+  "oido_s": 57.6
+ },
+ "Mes_Larmes_-_kobzx2z": {
+  "lengua": "fr",
+  "genero": "Hip-Hop",
+  "dura": 158.82,
+  "muda": 0.95,
+  "ultima_voz": 140.66,
+  "cola": 17.2,
+  "oido_s": 71.0
+ },
+ "Pas_que_tes_pas_-_AZUL": {
+  "lengua": "fr",
+  "genero": "Pop",
+  "dura": 202.41,
+  "muda": 3.64,
+  "ultima_voz": 196.64,
+  "cola": 2.13,
+  "oido_s": 62.6
+ },
+ "Pluie_d'entre_deux_saisons_-_Midnight_Prefou": {
+  "lengua": "fr",
+  "genero": "Pop",
+  "dura": 205.03,
+  "muda": 0.16,
+  "ultima_voz": 198.27,
+  "cola": 6.6,
+  "oido_s": 74.6
+ },
+ "POIGNEE_DE_MAIN_-_Cabbac": {
+  "lengua": "fr",
+  "genero": "Indie",
+  "dura": 209.03,
+  "muda": 0.01,
+  "ultima_voz": 200.29,
+  "cola": 8.73,
+  "oido_s": 68.4
+ },
+ "Séculaire_feat._Nÿme_-_saru": {
+  "lengua": "fr",
+  "genero": "Hip-Hop",
+  "dura": 158.92,
+  "muda": 4.39,
+  "ultima_voz": 154.14,
+  "cola": 0.39,
+  "oido_s": 68.5
+ },
+ "DON_VALDES_-_Tu_sais_Man": {
+  "lengua": "fr",
+  "genero": "Reggae",
+  "dura": 209.13,
+  "muda": 1.05,
+  "ultima_voz": 204.61,
+  "cola": 3.47,
+  "oido_s": 65.1
+ },
+ "Une_Vie_De_Roi_-_david": {
+  "lengua": "fr",
+  "genero": "Pop",
+  "dura": 302.97,
+  "muda": 1.5,
+  "ultima_voz": 236.98,
+  "cola": 64.49,
+  "oido_s": 79.8
+ },
+ "Le_royaume_des_glous_glous_-_Raoul_de_QSM": {
+  "lengua": "fr",
+  "genero": "Metal",
+  "dura": 163.47,
+  "muda": 0.02,
+  "ultima_voz": 162.59,
+  "cola": 0.86,
+  "oido_s": 66.7
+ },
+ "En_liberté_-_tom.leyak": {
+  "lengua": "fr",
+  "genero": "Indie",
+  "dura": 234.1,
+  "muda": 1.06,
+  "ultima_voz": 228.74,
+  "cola": 4.3,
+  "oido_s": 77.1
+ }
+}

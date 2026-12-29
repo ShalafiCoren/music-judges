@@ -1,0 +1,182 @@
+[
+ {
+  "pieza": "00_BN1-129-Eb_comp_mic.wav",
+  "ref": 129.0,
+  "medido": 130.4,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_BN1-147-Gb_comp_mic.wav",
+  "ref": 147.0,
+  "medido": 150.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_BN2-131-B_comp_mic.wav",
+  "ref": 131.0,
+  "medido": 130.4,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_BN2-166-Ab_comp_mic.wav",
+  "ref": 166.0,
+  "medido": 83.3,
+  "casa": "octava"
+ },
+ {
+  "pieza": "00_BN3-119-G_comp_mic.wav",
+  "ref": 119.0,
+  "medido": 120.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_BN3-154-E_comp_mic.wav",
+  "ref": 154.0,
+  "medido": 150.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Funk1-114-Ab_comp_mic.wav",
+  "ref": 114.0,
+  "medido": 115.4,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Funk1-97-C_comp_mic.wav",
+  "ref": 97.0,
+  "medido": 96.8,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Funk2-108-Eb_comp_mic.wav",
+  "ref": 108.0,
+  "medido": 107.1,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Funk2-119-G_comp_mic.wav",
+  "ref": 119.0,
+  "medido": 120.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Funk3-112-C#_comp_mic.wav",
+  "ref": 112.0,
+  "medido": 111.1,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Funk3-98-A_comp_mic.wav",
+  "ref": 98.0,
+  "medido": 96.8,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Jazz1-130-D_comp_mic.wav",
+  "ref": 130.0,
+  "medido": 125.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Jazz1-200-B_comp_mic.wav",
+  "ref": 200.0,
+  "medido": 100.0,
+  "casa": "octava"
+ },
+ {
+  "pieza": "00_Jazz2-110-Bb_comp_mic.wav",
+  "ref": 110.0,
+  "medido": 111.1,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Jazz2-187-F#_comp_mic.wav",
+  "ref": 187.0,
+  "medido": 93.7,
+  "casa": "octava"
+ },
+ {
+  "pieza": "00_Jazz3-137-Eb_comp_mic.wav",
+  "ref": 137.0,
+  "medido": 136.4,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Jazz3-150-C_comp_mic.wav",
+  "ref": 150.0,
+  "medido": 150.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Rock1-130-A_comp_mic.wav",
+  "ref": 130.0,
+  "medido": 130.4,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Rock1-90-C#_comp_mic.wav",
+  "ref": 90.0,
+  "medido": 90.9,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Rock2-142-D_comp_mic.wav",
+  "ref": 142.0,
+  "medido": 142.9,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Rock2-85-F_comp_mic.wav",
+  "ref": 85.0,
+  "medido": 85.7,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Rock3-117-Bb_comp_mic.wav",
+  "ref": 117.0,
+  "medido": 115.4,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_Rock3-148-C_comp_mic.wav",
+  "ref": 148.0,
+  "medido": 150.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_SS1-100-C#_comp_mic.wav",
+  "ref": 100.0,
+  "medido": 100.0,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_SS1-68-E_comp_mic.wav",
+  "ref": 68.0,
+  "medido": 68.2,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_SS2-107-Ab_comp_mic.wav",
+  "ref": 107.0,
+  "medido": 107.1,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_SS2-88-F_comp_mic.wav",
+  "ref": 88.0,
+  "medido": 88.2,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_SS3-84-Bb_comp_mic.wav",
+  "ref": 84.0,
+  "medido": 83.3,
+  "casa": "exacto"
+ },
+ {
+  "pieza": "00_SS3-98-C_comp_mic.wav",
+  "ref": 98.0,
+  "medido": 96.8,
+  "casa": "exacto"
+ }
+]

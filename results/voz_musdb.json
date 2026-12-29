@@ -1,0 +1,571 @@
+{
+ "filas": [
+  {
+   "cancion": "AM Contra - Heart Peripheral",
+   "voz_ref_db": -18.8,
+   "mezcla": {
+    "cuota": 0.3005,
+    "cuota_max": 0.2991
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Al James - Schoolboy Facination",
+   "voz_ref_db": -20.1,
+   "mezcla": {
+    "cuota": 0.4728,
+    "cuota_max": 0.4895
+   },
+   "acomp": {
+    "cuota": 0.0002,
+    "cuota_max": 0.0002
+   }
+  },
+  {
+   "cancion": "Angels In Amplifiers - I'm Alright",
+   "voz_ref_db": -18.8,
+   "mezcla": {
+    "cuota": 0.3799,
+    "cuota_max": 0.4141
+   },
+   "acomp": {
+    "cuota": 0.0002,
+    "cuota_max": 0.0001
+   }
+  },
+  {
+   "cancion": "Arise - Run Run Run",
+   "voz_ref_db": -22.0,
+   "mezcla": {
+    "cuota": 0.1298,
+    "cuota_max": 0.124
+   },
+   "acomp": {
+    "cuota": 0.0001,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "BKS - Bulldozer",
+   "voz_ref_db": -25.8,
+   "mezcla": {
+    "cuota": 0.0635,
+    "cuota_max": 0.0675
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "BKS - Too Much",
+   "voz_ref_db": -20.5,
+   "mezcla": {
+    "cuota": 0.339,
+    "cuota_max": 0.3452
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0001
+   }
+  },
+  {
+   "cancion": "Ben Carrigan - We'll Talk About It All Tonight",
+   "voz_ref_db": -23.4,
+   "mezcla": {
+    "cuota": 0.156,
+    "cuota_max": 0.1204
+   },
+   "acomp": {
+    "cuota": 0.0001,
+    "cuota_max": 0.0001
+   }
+  },
+  {
+   "cancion": "Bobby Nobody - Stitch Up",
+   "voz_ref_db": -21.7,
+   "mezcla": {
+    "cuota": 0.1869,
+    "cuota_max": 0.1867
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Buitraker - Revo X",
+   "voz_ref_db": -22.1,
+   "mezcla": {
+    "cuota": 0.1335,
+    "cuota_max": 0.1367
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Carlos Gonzalez - A Place For Us",
+   "voz_ref_db": -16.8,
+   "mezcla": {
+    "cuota": 0.5392,
+    "cuota_max": 0.5414
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Cristina Vane - So Easy",
+   "voz_ref_db": -23.4,
+   "mezcla": {
+    "cuota": 0.2221,
+    "cuota_max": 0.2515
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Detsky Sad - Walkie Talkie",
+   "voz_ref_db": -18.9,
+   "mezcla": {
+    "cuota": 0.4161,
+    "cuota_max": 0.4107
+   },
+   "acomp": {
+    "cuota": 0.0127,
+    "cuota_max": 0.0007
+   }
+  },
+  {
+   "cancion": "Enda Reilly - Cur An Long Ag Seol",
+   "voz_ref_db": -16.5,
+   "mezcla": {
+    "cuota": 0.4459,
+    "cuota_max": 0.4709
+   },
+   "acomp": {
+    "cuota": 0.0004,
+    "cuota_max": 0.0005
+   }
+  },
+  {
+   "cancion": "Forkupines - Semantics",
+   "voz_ref_db": -20.8,
+   "mezcla": {
+    "cuota": 0.2376,
+    "cuota_max": 0.2026
+   },
+   "acomp": {
+    "cuota": 0.0006,
+    "cuota_max": 0.0002
+   }
+  },
+  {
+   "cancion": "Georgia Wonder - Siren",
+   "voz_ref_db": -20.1,
+   "mezcla": {
+    "cuota": 0.3456,
+    "cuota_max": 0.3303
+   },
+   "acomp": {
+    "cuota": 0.0009,
+    "cuota_max": 0.0009
+   }
+  },
+  {
+   "cancion": "Girls Under Glass - We Feel Alright",
+   "voz_ref_db": -19.9,
+   "mezcla": {
+    "cuota": 0.2791,
+    "cuota_max": 0.2788
+   },
+   "acomp": {
+    "cuota": 0.0004,
+    "cuota_max": 0.0003
+   }
+  },
+  {
+   "cancion": "Hollow Ground - Ill Fate",
+   "voz_ref_db": -21.6,
+   "mezcla": {
+    "cuota": 0.1748,
+    "cuota_max": 0.18
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "James Elder & Mark M Thompson - The English Actor",
+   "voz_ref_db": -18.1,
+   "mezcla": {
+    "cuota": 0.318,
+    "cuota_max": 0.2632
+   },
+   "acomp": {
+    "cuota": 0.0007,
+    "cuota_max": 0.0009
+   }
+  },
+  {
+   "cancion": "Juliet's Rescue - Heartbeats",
+   "voz_ref_db": -23.5,
+   "mezcla": {
+    "cuota": 0.1218,
+    "cuota_max": 0.1179
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Little Chicago's Finest - My Own",
+   "voz_ref_db": -28.3,
+   "mezcla": {
+    "cuota": 0.2165,
+    "cuota_max": 0.2437
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Louis Cressy Band - Good Time",
+   "voz_ref_db": -21.4,
+   "mezcla": {
+    "cuota": 0.2672,
+    "cuota_max": 0.3065
+   },
+   "acomp": {
+    "cuota": 0.0031,
+    "cuota_max": 0.0046
+   }
+  },
+  {
+   "cancion": "Lyndsey Ollard - Catching Up",
+   "voz_ref_db": -19.3,
+   "mezcla": {
+    "cuota": 0.462,
+    "cuota_max": 0.5085
+   },
+   "acomp": {
+    "cuota": 0.0004,
+    "cuota_max": 0.0006
+   }
+  },
+  {
+   "cancion": "M.E.R.C. Music - Knockout",
+   "voz_ref_db": -21.0,
+   "mezcla": {
+    "cuota": 0.313,
+    "cuota_max": 0.3025
+   },
+   "acomp": {
+    "cuota": 0.0001,
+    "cuota_max": 0.0001
+   }
+  },
+  {
+   "cancion": "Moosmusic - Big Dummy Shake",
+   "voz_ref_db": -17.7,
+   "mezcla": {
+    "cuota": 0.3414,
+    "cuota_max": 0.3774
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Motor Tapes - Shore",
+   "voz_ref_db": -26.4,
+   "mezcla": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   },
+   "acomp": {
+    "cuota": 0.0006,
+    "cuota_max": 0.0008
+   }
+  },
+  {
+   "cancion": "Mu - Too Bright",
+   "voz_ref_db": -19.6,
+   "mezcla": {
+    "cuota": 0.3258,
+    "cuota_max": 0.3225
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Nerve 9 - Pray For The Rain",
+   "voz_ref_db": -16.6,
+   "mezcla": {
+    "cuota": 0.4967,
+    "cuota_max": 0.5334
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "PR - Happy Daze",
+   "voz_ref_db": -33.6,
+   "mezcla": {
+    "cuota": 0.0038,
+    "cuota_max": 0.0037
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "PR - Oh No",
+   "voz_ref_db": -37.1,
+   "mezcla": {
+    "cuota": 0.0023,
+    "cuota_max": 0.0031
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Punkdisco - Oral Hygiene",
+   "voz_ref_db": -23.0,
+   "mezcla": {
+    "cuota": 0.1626,
+    "cuota_max": 0.1996
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Raft Monk - Tiring",
+   "voz_ref_db": -19.5,
+   "mezcla": {
+    "cuota": 0.1924,
+    "cuota_max": 0.1855
+   },
+   "acomp": {
+    "cuota": 0.0009,
+    "cuota_max": 0.0004
+   }
+  },
+  {
+   "cancion": "Sambasevam Shanmugam - Kaathaadi",
+   "voz_ref_db": -16.6,
+   "mezcla": {
+    "cuota": 0.3972,
+    "cuota_max": 0.2504
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Secretariat - Borderline",
+   "voz_ref_db": -19.1,
+   "mezcla": {
+    "cuota": 0.3445,
+    "cuota_max": 0.4113
+   },
+   "acomp": {
+    "cuota": 0.0002,
+    "cuota_max": 0.0004
+   }
+  },
+  {
+   "cancion": "Secretariat - Over The Top",
+   "voz_ref_db": -20.6,
+   "mezcla": {
+    "cuota": 0.1802,
+    "cuota_max": 0.171
+   },
+   "acomp": {
+    "cuota": 0.001,
+    "cuota_max": 0.0013
+   }
+  },
+  {
+   "cancion": "Side Effects Project - Sing With Me",
+   "voz_ref_db": -21.5,
+   "mezcla": {
+    "cuota": 0.3401,
+    "cuota_max": 0.3581
+   },
+   "acomp": {
+    "cuota": 0.0011,
+    "cuota_max": 0.0008
+   }
+  },
+  {
+   "cancion": "Signe Jakobsen - What Have You Done To Me",
+   "voz_ref_db": -16.8,
+   "mezcla": {
+    "cuota": 0.3429,
+    "cuota_max": 0.4032
+   },
+   "acomp": {
+    "cuota": 0.0004,
+    "cuota_max": 0.0005
+   }
+  },
+  {
+   "cancion": "Skelpolu - Resurrection",
+   "voz_ref_db": -18.1,
+   "mezcla": {
+    "cuota": 0.0288,
+    "cuota_max": 0.0399
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Speak Softly - Broken Man",
+   "voz_ref_db": -22.8,
+   "mezcla": {
+    "cuota": 0.0936,
+    "cuota_max": 0.0768
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "Speak Softly - Like Horses",
+   "voz_ref_db": -17.5,
+   "mezcla": {
+    "cuota": 0.2339,
+    "cuota_max": 0.2279
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  },
+  {
+   "cancion": "The Doppler Shift - Atrophy",
+   "voz_ref_db": -22.3,
+   "mezcla": {
+    "cuota": 0.1505,
+    "cuota_max": 0.1457
+   },
+   "acomp": {
+    "cuota": 0.0,
+    "cuota_max": 0.0
+   }
+  }
+ ],
+ "con_voz": [
+  0.0,
+  0.0031,
+  0.0037,
+  0.0399,
+  0.0675,
+  0.0768,
+  0.1179,
+  0.1204,
+  0.124,
+  0.1367,
+  0.1457,
+  0.171,
+  0.18,
+  0.1855,
+  0.1867,
+  0.1996,
+  0.2026,
+  0.2279,
+  0.2437,
+  0.2504,
+  0.2515,
+  0.2632,
+  0.2788,
+  0.2991,
+  0.3025,
+  0.3065,
+  0.3225,
+  0.3303,
+  0.3452,
+  0.3581,
+  0.3774,
+  0.4032,
+  0.4107,
+  0.4113,
+  0.4141,
+  0.4709,
+  0.4895,
+  0.5085,
+  0.5334,
+  0.5414
+ ],
+ "sin_voz": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0004,
+  0.0004,
+  0.0005,
+  0.0005,
+  0.0006,
+  0.0007,
+  0.0008,
+  0.0008,
+  0.0009,
+  0.0009,
+  0.0013,
+  0.0046
+ ],
+ "corte": 0.0031,
+ "fallos_con_voz": 1,
+ "fallos_sin_voz": 1
+}
